@@ -6,10 +6,10 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.util.EnumSet;
 
-/** Forge for 1.6.4: its interfaces are filled in at run time, because they name classes that later versions do not have. */
+/** Forge for 1.4.7 to 1.6.4: its interfaces are filled in at run time, because they name classes that later versions do not have. */
 final class Fml164 implements InvocationHandler, EvoCapes.Sender {
     private final EnumSet<?> ticks;
-    private final Class<?> packet = Class.forName("net.minecraft.network.packet.Packet250CustomPayload");
+    private final Class<?> packet = Game.type("net.minecraft.network.packet.Packet250CustomPayload", "di");
     private final Method send;
 
     @SuppressWarnings({"unchecked", "rawtypes"})

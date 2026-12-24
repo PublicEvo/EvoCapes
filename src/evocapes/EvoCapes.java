@@ -17,11 +17,11 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 import javax.imageio.ImageIO;
 
 /**
- * Shows the capes of an EvoCore server, Minecraft 1.6.4 to 1.12.2. The list and the pictures come through the connection to the server
+ * Shows the capes of an EvoCore server, Minecraft 1.4.7 to 1.12.2. The list and the pictures come through the connection to the server
  * itself, so neither an address nor a file belongs to this mod. The game draws and swings the cape: only its texture is set.
  */
 public final class EvoCapes {
-    public static final String ID = "evocapes", VERSION = "1.1", CHANNEL = "evocapes:main";
+    public static final String ID = "evocapes", VERSION = "1.2", CHANNEL = "evocapes:main";
 
     interface Sender { void send(byte[] data) throws Exception; }
 
